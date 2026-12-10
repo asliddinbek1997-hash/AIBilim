@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827"><meta name="description" content="BilimAI — maktab o'quvchilari uchun sun'iy intellektli ustoz, test va bilim tahlili.">
+  <title>BilimAI — Sening aqlli ustozing</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#"><span class="brand-mark">B</span><span>Bilim<span class="brand-ai">AI</span><small>TA'LIM KELAJAGI</small></span></a>
+    <div class="profile-mini"><div class="avatar">O</div><div><b id="sideName">O'quvchi</b><small id="sideGrade">Sinf tanlanmagan</small></div><button class="icon-btn" id="settingsBtn" title="Sozlamalar">⚙</button></div>
+    <nav>
+      <button class="nav-item active" data-page="home"><span>⌂</span> Bosh sahifa</button>
+      <button class="nav-item" data-page="tutor"><span>✦</span> AI ustoz</button>
+      <button class="nav-item" data-page="subjects"><span>▦</span> Fanlar va mavzular</button>
+      <button class="nav-item" data-page="tests"><span>✓</span> Test sinovlari</button>
+      <button class="nav-item" data-page="analytics"><span>◷</span> Bilim tahlili</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="help-card"><div class="sparkle">✦</div><b>Har kuni oz-ozdan!</b><p>Bugungi kichik qadam — ertangi katta yutuq.</p></div><small>© 2026 BilimAI</small></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="mobile-menu" id="menuBtn">☰</button><div class="top-actions">
+  <span class="status-dot" id="aiStatus"></span>
+  <span id="aiStatusText">AI tekshirilmoqda</span>
+  <button class="avatar small-avatar" id="profileBtn">O</button>
+  <button id="logoutBtn" type="button" hidden>Chiqish</button>
+</div></header>
+    <div class="content" id="content">
+      <section class="welcome-row"><div><div class="eyebrow">✦ BUGUNGI O'QISH VAQTI</div><h1>Salom, <span id="welcomeName">O'quvchi</span>! 👋</h1><p>Bugun yangi bilimlarni kashf etishga tayyormisan?</p></div><div class="date-chip" id="todayDate"></div></section>
+      <section class="hero">
+        <div class="hero-copy"><span class="hero-tag">✦ SHAXSIY AI YORDAMCHING</span><h2>Bilim olish endi<br><em>yanada oson!</em></h2><p>AI ustozing bilan savollaringga javob top, bilimlaringni sinab ko'r va maqsadingga yaqinlash.</p><button class="primary-btn" data-go="tutor">AI ustoz bilan suhbat <span>→</span></button></div>
+        <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="bot">✦</div><span class="float-card fc-one">🧠 Bilim +1</span><span class="float-card fc-two">⚡ AI yordamchi</span><span class="float-card fc-three">📚 O'rganamiz!</span></div>
+      </section>
+      <section class="stats-grid">
+        <div class="stat-card"><span class="stat-icon purple">▦</span><div><small>O'rganilgan fanlar</small><b id="statSubjects">0</b><small>12 ta fan mavjud</small></div></div>
+        <div class="stat-card"><span class="stat-icon green">✓</span><div><small>Yechilgan testlar</small><b id="statTests">0</b><small>Harakatda davom et!</small></div></div>
+        <div class="stat-card"><span class="stat-icon orange">◷</span><div><small>O'rtacha natija</small><b id="statScore">0%</b><small>Biliming o'sib bormoqda</small></div></div>
+      </section>
+      <section class="section-head"><div><h3>Fanlarni o'rganishni boshlang</h3><p>O'zingizga kerakli fanni tanlang</p></div><button class="text-btn" data-go="subjects">Barchasi →</button></section>
+      <div class="subject-grid" id="homeSubjects"></div>
+      <section class="section-head"><div><h3>Tezkor imkoniyatlar</h3><p>Bir qadamda bilimlaringizni rivojlantiring</p></div></section>
+      <div class="quick-grid"><button class="quick-card" data-go="tests"><span>📝</span><b>Test ishlash</b><small>Bilimingizni tekshiring</small></button><button class="quick-card" data-go="tutor"><span>💬</span><b>Savol berish</b><small>AI ustozdan yordam oling</small></button><button class="quick-card" data-go="analytics"><span>📊</span><b>Natijalarni ko'rish</b><small>O'sishingizni kuzating</small></button></div>
+    </div>
+  </main>
+</div>
+<div class="modal-backdrop" id="modal"><div class="modal"><button class="modal-close" id="closeModal">×</button><div class="eyebrow">SHAXSIY SOZLAMALAR</div><h2>Profil ma'lumotlari</h2><label>Ismingiz<input id="nameInput" placeholder="Masalan, Ali"></label><label>Sinfingiz<select id="gradeInput"><option value="">Sinfni tanlang</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option></select></label><div class="panel" style="margin-top:18px">
+  <h3>🏆 Mening yutuqlarim</h3>
+  <div id="achievementsList"></div>
+</div>
+
+<button class="primary-btn full" id="saveProfile">Saqlash</button></div></div>
+<div class="toast" id="toast"></div>
+
+<!-- Firebase login va ro'yxatdan o'tish oynasi -->
+<div class="modal-backdrop" id="authModal">
+  <div class="auth-modal">
+    <button class="modal-close" id="authClose">×</button>
+
+    <div class="eyebrow">BILIMAI HISOBI</div>
+    <h2 id="authTitle">Hisobga kirish</h2>
+    <p id="authDescription">BilimAI xizmatidan foydalanish uchun hisobingizga kiring.</p>
+
+    <form id="authForm">
+      <label>
+        Elektron pochta
+        <input type="email" id="authEmail" placeholder="email@example.com" required>
+      </label>
+
+      <label>
+        Parol
+        <input type="password" id="authPassword" placeholder="Kamida 6 ta belgi" minlength="6" required>
+      </label>
+
+      <button type="submit" class="primary-btn full" id="authSubmit">
+        Kirish
+      </button>
+
+      <div class="auth-error" id="authError"></div>
+    </form>
+
+    <button class="auth-switch" id="authSwitch" type="button">
+      Hisobingiz yo'qmi? Ro'yxatdan o'tish
+    </button>
+  </div>
+</div>
+
+<script src="/app.js"></script>
+<script type="module" src="/js/auth.js"></script>
+</body></html>
