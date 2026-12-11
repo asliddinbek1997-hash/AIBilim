@@ -56,16 +56,17 @@
   margin-top: 10px;
 }
 
-/* ===== BILIMAI DARK PREMIUM THEME ===== */
+
+/* ===== BILIMAI MODERN PREMIUM THEME ===== */
 
 :root {
-  color-scheme: dark;
-  --bg: #0b1020;
-  --ink: #f1f3fa;
-  --muted: #929bb2;
-  --line: #252d43;
-  --purple: #9878ff;
-  --dark: #080d19;
+  color-scheme: light;
+  --bg: #f5f7fc;
+  --ink: #20243a;
+  --muted: #7b8298;
+  --line: #e8eaf2;
+  --purple: #7255e8;
+  --blue: #4c7cf3;
 }
 
 body {
@@ -75,13 +76,13 @@ body {
 
 .sidebar,
 .topbar {
-  background: #101729;
+  background: #ffffff;
   border-color: var(--line);
 }
 
 .brand,
 .breadcrumb b {
-  color: #f5f3ff;
+  color: #34256f;
 }
 
 .profile-mini,
@@ -91,24 +92,27 @@ body {
 }
 
 .nav-item {
-  color: #a5aec3;
+  color: #687089;
+  border-radius: 12px;
 }
 
 .nav-item.active,
 .nav-item:hover {
-  background: #292044;
-  color: #b9a5ff;
+  background: #f0edff;
+  color: #7052df;
 }
 
 .help-card,
 .side-tips {
-  background: #19172e;
-  color: #f1edff;
+  background: linear-gradient(135deg, #eeeaff, #e8f1ff);
+  color: #35276f;
+  border: 1px solid #e3ddff;
+  border-radius: 18px;
 }
 
 .help-card p,
 .side-tips p {
-  color: #a6a1bd;
+  color: #77718f;
 }
 
 .date-chip,
@@ -118,105 +122,121 @@ body {
 .panel,
 .subject-detail,
 .analysis-stat {
-  background: #141d31;
-  border-color: var(--line);
+  background: #ffffff;
+  border: 1px solid var(--line);
   color: var(--ink);
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(35, 42, 80, .04);
 }
 
 .subject-card:hover {
-  background: #1c2740;
-  border-color: #7658e4;
+  background: #fbfaff;
+  border-color: #c8bcff;
+  box-shadow: 0 10px 28px rgba(114, 85, 232, .10);
+  transform: translateY(-3px);
 }
 
 .chat-panel {
-  background: #111a2d;
+  background: #ffffff;
   border-color: var(--line);
+  border-radius: 18px;
 }
 
 .chat-messages {
-  background: #0d1526;
+  background: #f8f9fd;
 }
 
 .message.ai {
-  background: #19243a;
-  border-color: #2a3650;
-  color: #edf0fa;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  color: #30364d;
+  border-radius: 16px;
 }
 
 .message.user {
-  background: linear-gradient(120deg, #7958e8, #5136b5);
-  color: white;
+  background: linear-gradient(120deg, #8064ed, #527cf0);
+  color: #ffffff;
+  border-radius: 16px;
 }
 
 .modal,
 .auth-modal {
-  background: #141d31;
+  background: #ffffff;
   color: var(--ink);
   border: 1px solid var(--line);
-  box-shadow: 0 20px 60px #0008;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(35, 42, 80, .15);
 }
 
 .modal label,
 .auth-modal label {
-  color: #d7dcef;
+  color: #555d75;
 }
 
 input,
 select,
 textarea,
 .test-controls select {
-  background: #101a2e;
-  color: #f1f3fa;
-  border: 1px solid #303b55;
+  background: #ffffff;
+  color: #252a40;
+  border: 1px solid #dfe3ef;
+  border-radius: 10px;
 }
 
 input::placeholder,
 textarea::placeholder {
-  color: #7e89a2;
+  color: #a0a6b7;
 }
 
 .topic-chip {
-  background: #292044;
-  color: #c5b5ff;
+  background: #f0edff;
+  color: #7052df;
+  border-radius: 20px;
 }
 
 .option {
-  background: #172238;
-  border-color: #303b55;
-  color: #e9edfa;
+  background: #ffffff;
+  border: 1px solid #e1e5ef;
+  color: #30364d;
+  border-radius: 12px;
 }
 
 .option:hover {
-  border-color: #9878ff;
+  border-color: #8b75eb;
+  background: #f8f6ff;
 }
 
 .result-box {
-  background: #211b3c;
-  color: #f1edff;
+  background: #f0edff;
+  color: #4c388f;
+  border-radius: 14px;
 }
 
 .bar-track {
-  background: #30334a;
+  background: #e9ecf5;
 }
 
 .float-card {
-  background: #202b43;
-  color: #f1f3fa;
-  border: 1px solid #35415c;
+  background: #ffffff;
+  color: #30364d;
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 24px rgba(35, 42, 80, .08);
 }
 
 .toast {
-  background: #24203e;
-  color: white;
+  background: #30265c;
+  color: #ffffff;
+  border-radius: 12px;
 }
 
 button {
-  transition: background .2s, border-color .2s, transform .2s;
+  transition: all .2s ease;
 }
 
 button:focus-visible,
 input:focus-visible,
-select:focus-visible {
-  outline: 2px solid #9878ff;
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #8064ed;
   outline-offset: 2px;
 }
