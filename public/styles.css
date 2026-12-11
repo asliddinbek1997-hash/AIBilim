@@ -55,3 +55,168 @@
   font-size: 12px;
   margin-top: 10px;
 }
+
+/* ===== BILIMAI DARK PREMIUM THEME ===== */
+
+:root {
+  color-scheme: dark;
+  --bg: #0b1020;
+  --ink: #f1f3fa;
+  --muted: #929bb2;
+  --line: #252d43;
+  --purple: #9878ff;
+  --dark: #080d19;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.sidebar,
+.topbar {
+  background: #101729;
+  border-color: var(--line);
+}
+
+.brand,
+.breadcrumb b {
+  color: #f5f3ff;
+}
+
+.profile-mini,
+.chat-head,
+.chat-form {
+  border-color: var(--line);
+}
+
+.nav-item {
+  color: #a5aec3;
+}
+
+.nav-item.active,
+.nav-item:hover {
+  background: #292044;
+  color: #b9a5ff;
+}
+
+.help-card,
+.side-tips {
+  background: #19172e;
+  color: #f1edff;
+}
+
+.help-card p,
+.side-tips p {
+  color: #a6a1bd;
+}
+
+.date-chip,
+.stat-card,
+.subject-card,
+.quick-card,
+.panel,
+.subject-detail,
+.analysis-stat {
+  background: #141d31;
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.subject-card:hover {
+  background: #1c2740;
+  border-color: #7658e4;
+}
+
+.chat-panel {
+  background: #111a2d;
+  border-color: var(--line);
+}
+
+.chat-messages {
+  background: #0d1526;
+}
+
+.message.ai {
+  background: #19243a;
+  border-color: #2a3650;
+  color: #edf0fa;
+}
+
+.message.user {
+  background: linear-gradient(120deg, #7958e8, #5136b5);
+  color: white;
+}
+
+.modal,
+.auth-modal {
+  background: #141d31;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  box-shadow: 0 20px 60px #0008;
+}
+
+.modal label,
+.auth-modal label {
+  color: #d7dcef;
+}
+
+input,
+select,
+textarea,
+.test-controls select {
+  background: #101a2e;
+  color: #f1f3fa;
+  border: 1px solid #303b55;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #7e89a2;
+}
+
+.topic-chip {
+  background: #292044;
+  color: #c5b5ff;
+}
+
+.option {
+  background: #172238;
+  border-color: #303b55;
+  color: #e9edfa;
+}
+
+.option:hover {
+  border-color: #9878ff;
+}
+
+.result-box {
+  background: #211b3c;
+  color: #f1edff;
+}
+
+.bar-track {
+  background: #30334a;
+}
+
+.float-card {
+  background: #202b43;
+  color: #f1f3fa;
+  border: 1px solid #35415c;
+}
+
+.toast {
+  background: #24203e;
+  color: white;
+}
+
+button {
+  transition: background .2s, border-color .2s, transform .2s;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #9878ff;
+  outline-offset: 2px;
+}
