@@ -242,3 +242,107 @@ textarea:focus-visible {
   outline: 2px solid #1677f9;
   outline-offset: 2px;
 }
+
+/* ===== BILIMAI BLUE MINIMALIST FINAL FIX ===== */
+
+:root {
+  --purple: #1677f9;
+  --dark: #17345c;
+}
+
+/* Asosiy banner */
+.hero {
+  background: linear-gradient(120deg, #1266dc, #258cf5 65%, #51a9ff);
+  color: #ffffff;
+  border: 1px solid #d5e9ff;
+}
+
+.hero-tag {
+  color: #dceeff;
+}
+
+.hero h2 em {
+  color: #c5e3ff;
+}
+
+.hero p {
+  color: #e5f2ff;
+}
+
+/* Asosiy tugma */
+.primary-btn {
+  background: #ffffff;
+  color: #1266dc;
+  box-shadow: 0 5px 16px #064a9c30;
+}
+
+.primary-btn:hover {
+  background: #eaf4ff;
+}
+
+/* AI belgisi */
+.bot {
+  background: linear-gradient(145deg, #ffffff, #b9dcff);
+  color: #1677f9;
+  box-shadow: 0 0 60px #ffffff55, inset 0 2px 10px #ffffff;
+}
+
+.orbit {
+  border-color: #ffffff45;
+}
+
+/* Logo */
+.brand-mark {
+  background: linear-gradient(140deg, #258cf5, #075bd6);
+}
+
+.brand-ai {
+  color: #1677f9;
+}
+
+/* Menyu va faol elementlar */
+.nav-item.active,
+.nav-item:hover {
+  background: #e6f2ff;
+  color: #1266dc;
+}
+
+/* Statistika belgisi */
+.purple {
+  background: #e8f2ff;
+  color: #1677f9;
+}
+
+/* Test va natijalar */
+.message.user {
+  background: #1677f9;
+}
+
+.chat-form button {
+  background: #1677f9;
+}
+
+.option input {
+  accent-color: #1677f9;
+}
+
+.result-box {
+  background: #eaf3ff;
+}
+
+.result-box b {
+  color: #1266dc;
+}
+
+.bar-fill {
+  background: #1677f9;
+}
+
+.text-btn {
+  color: #1266dc;
+}
+
+.topic-chip {
+  background: #eaf3ff;
+  color: #1266dc;
+}
